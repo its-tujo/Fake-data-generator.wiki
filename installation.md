@@ -1,4 +1,4 @@
-# Installation und Nutzung
+# Installation und Verwendung
 
 ## Installation
 
