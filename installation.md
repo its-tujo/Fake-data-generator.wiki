@@ -18,3 +18,26 @@ Alternativ kannst du die Dateien auch lokal verwenden:
 3. Die generierten Daten werden unterhalb des Formulars angezeigt.
 
 ***
+# Installation and use
+
+## Installation
+
+The Fake Data Generator runs completely in the browser and does not require any special installation. You can use it directly via the provided website:
+
+1. Visit [https://the13joker1.github.io/Fake-data-generator/](https://the13joker1.github.io/Fake-data-generator/).
+
+Alternatively, you can also use the files locally:
+
+1. Download the files or clone the repository.
+
+2. Open the `index.html` file in your web browser.
+
+## Use
+
+1. Select the desired language from the drop-down menu.
+
+2. Click on the "Generate" button to get random fake data.
+
+3. The generated data is displayed below the form.
+
+***
