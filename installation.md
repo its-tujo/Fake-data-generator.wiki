@@ -8,7 +8,7 @@ Der Fake Data Generator läuft vollständig im Browser und erfordert keine spezi
 
 Alternativ kannst du die Dateien auch lokal verwenden:
 
-1. Lade die Dateien herunter oder klonen das Repository.
+1. Lade die Dateien herunter oder klone das Repository.
 2. Öffne die `index.html`-Datei in deinem Webbrowser.
 
 ## Verwendung
