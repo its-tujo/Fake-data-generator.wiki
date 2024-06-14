@@ -8,8 +8,6 @@ Welcome to the Fake Data Generator Wiki! This wiki contains information on the u
 
 - [Contributing](https://github.com/the13joker1/Fake-data-generator/wiki/contributing)
 
-- [Contributing](https://github.com/the13joker1/Fake-data-generator/wiki/contributing)
-
 ***
 Willkommen beim Fake Data Generator Wiki! Dieses Wiki enthält Informationen zur Verwendung des Generators und zur Funktionsweise der FakerAPI.
 
